@@ -66,6 +66,15 @@ export default function StageActionButton({
 }: StageActionButtonProps) {
   const [btnState, setBtnState] = useState<ButtonState>('idle')
 
+  const handleClick = useCallback(() => {
+    if (btnState !== 'idle' || disabled || loading) return
+    setBtnState('success')
+    setTimeout(() => {
+      setBtnState('loading')
+      onClick()
+    }, 600)
+  }, [btnState, disabled, loading, onClick])
+
   const config = BUTTON_CONFIG[stage]
   if (!config) return null
 
@@ -75,15 +84,6 @@ export default function StageActionButton({
   } else if (supplierCount !== undefined && config.labelWithCount) {
     label = config.labelWithCount.replace('{n}', String(supplierCount))
   }
-
-  const handleClick = useCallback(() => {
-    if (btnState !== 'idle' || disabled || loading) return
-    setBtnState('success')
-    setTimeout(() => {
-      setBtnState('loading')
-      onClick()
-    }, 600)
-  }, [btnState, disabled, loading, onClick])
 
   const isDisabled = disabled || loading || btnState !== 'idle'
   const isLoading = loading || btnState === 'loading'

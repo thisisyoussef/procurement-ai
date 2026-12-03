@@ -535,7 +535,7 @@ export default function HomePage() {
           <div>
             <h3>Describe what you need</h3>
             <p>
-              "I need 500 custom hoodies with embroidered logos" is enough. Procurement AI asks smart follow-ups to nail the details - fabric, colors, budget, timeline.
+              &quot;I need 500 custom hoodies with embroidered logos&quot; is enough. Procurement AI asks smart follow-ups to nail the details - fabric, colors, budget, timeline.
             </p>
           </div>
           <div className="step-details">
@@ -607,7 +607,7 @@ export default function HomePage() {
           <div className="tl rv">
             <div className="tl-side">
               <div className="tl-label">Without Procurement AI</div>
-              <div className="tl-i"><span className="tl-ic">✕</span> Hours Googling "custom hoodie manufacturer"</div>
+              <div className="tl-i"><span className="tl-ic">✕</span> Hours Googling &quot;custom hoodie manufacturer&quot;</div>
               <div className="tl-i"><span className="tl-ic">✕</span> Scrolling Alibaba hoping the reviews are real</div>
               <div className="tl-i"><span className="tl-ic">✕</span> Cold emails that get ignored for weeks</div>
               <div className="tl-i"><span className="tl-ic">✕</span> No way to verify if a vendor is legitimate</div>
